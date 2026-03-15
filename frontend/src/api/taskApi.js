@@ -1,6 +1,9 @@
 import axios from 'axios';
 
-const BASE = 'http://localhost:3000/api/tasks';
+// const BASE = 'http://localhost:3000/api/tasks';
+
+const BASE = 'https://palnnerapp.onrender.com/api/tasks';
+
 
 export const taskApi = {
   /** Fetch year-level tasks */
